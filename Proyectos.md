@@ -30,10 +30,13 @@ Simplemente añadimos una lógica binaria que transforme por tramos la distancia
 ![image](https://github.com/user-attachments/assets/69655697-4d04-452e-a052-0704c02f4932)
 ![image](https://github.com/user-attachments/assets/f1ecbcaf-52ca-4f44-b6f0-6590d178be38)
 
+### Controlador
 Para el controlador de motores convertimos el rengo anterior (18-60) al correspondiente que queremos en motores (0-255). De este modo si se encuentre de frente ante una pared, parará completamente a 18 cm, para no chocar. Saturamos a 100 para que no corra demasiado durante las pruebas.
 
 ![image](https://github.com/user-attachments/assets/1fb740f5-88c6-4f11-bde2-b27255cd99f1)
 
+
+### Motores
 ![image](https://github.com/user-attachments/assets/a649fbf9-d595-43b4-a7d4-111b70ff219e)
 
 Como se desviaba un poco hacia la izquierda, significaba que la rueda derecha giraba más rápido que la otra, por eso reducimos la entrada que le llega con una ganancia. Esta se obtuvo por prueba y error, así que cuando se pruebe en el Piero_DIY habrá que volver a ajustarlo.
