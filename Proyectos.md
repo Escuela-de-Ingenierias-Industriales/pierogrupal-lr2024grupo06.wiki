@@ -24,13 +24,15 @@ Esto lo metemos en un bloque de Look-Up table y podemos tomar los datos como se 
 
 Se obtiene una distancia, la cual hemos acotado entre 18 y 60 cm. Tomando estos valores, añadimos un controlador para lo leds y otro para los motores:
 
-### Leds
+### Controlador Leds
 Simplemente añadimos una lógica binaria que transforme por tramos la distancia en números del 1 al 15 (correspondiente a cada estado).
 
 ![image](https://github.com/user-attachments/assets/69655697-4d04-452e-a052-0704c02f4932)
+
+### Leds
 ![image](https://github.com/user-attachments/assets/f1ecbcaf-52ca-4f44-b6f0-6590d178be38)
 
-### Controlador
+### Controlador Motores
 Para el controlador de motores convertimos el rengo anterior (18-60) al correspondiente que queremos en motores (0-255). De este modo si se encuentre de frente ante una pared, parará completamente a 18 cm, para no chocar. Saturamos a 100 para que no corra demasiado durante las pruebas.
 
 ![image](https://github.com/user-attachments/assets/1fb740f5-88c6-4f11-bde2-b27255cd99f1)
