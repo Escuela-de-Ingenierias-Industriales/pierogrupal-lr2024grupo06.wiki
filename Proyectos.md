@@ -36,4 +36,4 @@ Para el controlador de motores convertimos el rengo anterior (18-60) al correspo
 
 ![image](https://github.com/user-attachments/assets/a649fbf9-d595-43b4-a7d4-111b70ff219e)
 
-Como se desviaba un poco hacia la izquierda, significaba que la rueda derecha giraba más rápido que la otra, por eso reducimos la entrada que le llega con una ganancia.
+Como se desviaba un poco hacia la izquierda, significaba que la rueda derecha giraba más rápido que la otra, por eso reducimos la entrada que le llega con una ganancia. Esta se obtuvo por prueba y error, así que cuando se pruebe en el Piero_DIY habrá que volver a ajustarlo.
