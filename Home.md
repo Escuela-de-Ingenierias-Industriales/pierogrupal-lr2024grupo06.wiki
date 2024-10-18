@@ -2,7 +2,7 @@
 Hola, este es el grupo 6
 
 
-### Integrantes:
+## _Integrantes:_
 
 Aouraghe El Founti, Chaymae
 
