@@ -3,8 +3,6 @@
 ## _Videos:_
 Piero moviéndose en línea recta
 
-https://github.com/user-attachments/assets/ad57fb1b-fa87-4473-92e9-643b7c1b4948
-
 Piero evitando una esquina y pasando por una puerta, donde se puede ver el correcto funcionamiento de las leds
 
 https://github.com/user-attachments/assets/ab35838a-c76e-45c6-83d5-a879f461abe1
