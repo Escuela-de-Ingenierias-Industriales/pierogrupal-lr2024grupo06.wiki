@@ -3,11 +3,11 @@
 ## _Videos:_
 Piero moviéndose en línea recta
 
-https://github.com/user-attachments/assets/c85e9a46-31de-41b1-a770-766235e834a4
+https://github.com/user-attachments/assets/ad57fb1b-fa87-4473-92e9-643b7c1b4948
 
 Piero evitando una esquina y pasando por una puerta, donde se puede ver el correcto funcionamiento de las leds
 
-https://github.com/user-attachments/assets/b5cba3b2-126d-48c6-a45d-c1058e97fb75
+https://github.com/user-attachments/assets/ab35838a-c76e-45c6-83d5-a879f461abe1
 
 ## _Archivos:_
 ![image](https://github.com/user-attachments/assets/2fa0aed4-aaf5-4196-ba5a-abd2a88602c8)
