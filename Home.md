@@ -12,4 +12,4 @@ Aouraghe El Founti, Chaymae &emsp;&emsp;&emsp;DNI: &emsp;&emsp;[wiki individual]
 
 Criado Neumeister, Diego &emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;DNI: 03959264K &emsp;&emsp;[wiki individual](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-Diegocn223/wiki)
 
-Sierra Cano, Pablo &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;DNI: &emsp;&emsp;[wiki individual]()
+Sierra Cano, Pablo &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;DNI: 26264922A &emsp;&emsp;[wiki individual](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-Pabler2506/wiki/1-Home)
