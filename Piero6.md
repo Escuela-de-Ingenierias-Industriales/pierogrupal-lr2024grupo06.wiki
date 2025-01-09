@@ -42,3 +42,14 @@ Para el controlador de motores convertimos el rengo anterior (18-60) al correspo
 ![image](https://github.com/user-attachments/assets/a649fbf9-d595-43b4-a7d4-111b70ff219e)
 
 Como se desviaba un poco hacia la izquierda, significaba que la rueda derecha giraba más rápido que la otra, por eso reducimos la entrada que le llega con una ganancia. Esta se obtuvo por prueba y error, así que cuando se pruebe en el Piero_DIY habrá que volver a ajustarlo.
+
+# Análisis de motores
+Rampa
+![image](https://github.com/user-attachments/assets/d8e554c7-8c26-47e4-b851-ebd833870490)
+
+Pulsos
+![image](https://github.com/user-attachments/assets/3274c66e-2ae7-4bad-83c7-251c3b7cbc8b)
+
+
+# Control BA
+![image](https://github.com/user-attachments/assets/ba0c0ef4-d8f8-4905-96d7-12d6b997c5ba)
