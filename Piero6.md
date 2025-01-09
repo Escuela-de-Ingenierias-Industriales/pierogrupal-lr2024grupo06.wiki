@@ -53,3 +53,5 @@ Pulsos
 
 # Control BA
 ![image](https://github.com/user-attachments/assets/ba0c0ef4-d8f8-4905-96d7-12d6b997c5ba)
+
+El Piero físico solo implementa la salida a motores y la lectura de encoders.
