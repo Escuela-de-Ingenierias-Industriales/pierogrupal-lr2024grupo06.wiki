@@ -8,7 +8,7 @@ De este modo, desglosamos esta segunda parte según cada miembro en sus respecti
 
 ## _Integrantes:_
 
-Aouraghe El Founti, Chaymae &emsp;&emsp;&emsp;DNI: &emsp;&emsp;[wiki individual]()
+Aouraghe El Founti, Chaymae &emsp;&emsp;&emsp;DNI: 77773839Y &emsp;&emsp;[wiki individual]()
 
 Criado Neumeister, Diego &emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;DNI: 03959264K &emsp;&emsp;[wiki individual](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-Diegocn223/wiki)
 
