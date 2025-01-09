@@ -10,6 +10,6 @@ De este modo, desglosamos esta segunda parte según cada miembro.
 
 Aouraghe El Founti, Chaymae &ensp;&ensp;&ensp;&ensp;DNI:
 
-Criado Neumeister, Diego &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;DNI: 03959264K
+Criado Neumeister, Diego &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;DNI: 03959264K [WIKI](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-Diegocn223/wiki)
 
 Sierra Cano, Pablo &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;DNI:
